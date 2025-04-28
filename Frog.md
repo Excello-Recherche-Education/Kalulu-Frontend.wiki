@@ -1,5 +1,12 @@
 ![Screenshot_20180914-173546](https://github.com/user-attachments/assets/afef100f-b375-4c5d-9c40-a967ba80b1c3)
 
+The goal of the game is to spell a word correctly by tapping on the right letters or grapheme-phoneme units, as they move across the screen on lily pads.
+
+The player listens carefully to a spoken word and must rebuild it step-by-step, tapping each correct sound or letter in the correct sequence.
+Every time the player taps the correct item, the frog moves closer to crossing the water.
+
+**Kalulu instructions:** The frog wants to cross. Tap on the lily pads as they pass in front of the frog to spell the word you hear. Listen carefully!
+
 **Inputs**
 Word List: Words range from 2 to 8 letters in length.
 * Each word is fully segmented into its grapheme-phoneme (GP) units.
