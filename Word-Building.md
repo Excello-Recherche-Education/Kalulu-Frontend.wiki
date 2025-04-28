@@ -35,7 +35,7 @@ Feedback mechanisms are embedded:
 
 Word building mini-games include:
 Monkeys
-Frog
+[Frog](https://github.com/Excello-Recherche-Education/Kalulu/wiki/Frog)
 Caterpillar
 Turtles
 
