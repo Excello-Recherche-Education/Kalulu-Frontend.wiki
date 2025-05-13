@@ -1,3 +1,0 @@
-Syllable Finder
-* Crabs 
-* Jellyfish
