@@ -1,4 +1,4 @@
-A Syllable Identification Game is an educational activity designed to strengthen the connection between spoken language and its written form.
+A Syllable Finder Game is an educational activity designed to strengthen the connection between spoken language and its written form.
 
 In this game, players hear a syllable (a basic unit of sound that typically includes a vowel sound, alone or combined with consonants) and must identify and select its correct written representation from a set of options.
 
