@@ -4,9 +4,9 @@ This wiki outlines the structure, logic, and specifications of gameplay within t
 
 Kalulu is designed to support early reading skills through engaging, research-informed activities. Each game session contributes to teaching the alphabetic principle of a language and building a growing model of the child’s knowledge, enabling individualized progression and actionable insights for teachers.
 
-📚 Game Structure Overview
+📚 #Game Structure Overview
 
-Kalulu’s gameplay is organized into two nested levels:
+##Kalulu’s gameplay is organized into two nested levels:
 
 1. Game Types
 
@@ -21,9 +21,9 @@ Each game type targets a specific reading subskill and adheres to a common funct
 
 Each minigame is a themed implementation of a game type—featuring different animals, visual environments, and motivational mechanics created by different levels. Minigames vary in narrative and animation but inherit the logic of their parent game type.
 
-🎯 Pedagogical & Technical Foundation
+🎯 #Pedagogical & Technical Foundation
 
-All game types share a consistent input-output framework:
+##All game types share a consistent input-output framework:
 
 Inputs from the Kalulu Database:
 * A list of target items (syllables, words, etc.)
@@ -43,19 +43,19 @@ Outputs:
 
 📈 Adaptive Learning & Teacher Feedback
 
-Each session contributes to a cognitive model of the child’s knowledge. This enables:
+##Each session contributes to a cognitive model of the child’s knowledge. This enables:
 * Adaptive Difficulty: Future games adjust based on past performance.
 * Smart Target Selection: Items chosen to consolidate knowledge or test thresholds.
 * Progress Reporting: Aggregated data shared with teachers to track individual and class-wide learning trajectories.
 
-🐾 Thematic Engagement
+🐾 #Thematic Engagement
 
 While the underlying learning engine is consistent, themed minigames add variety and motivation:
 * Children might play the “Crabs” one day and “Jellyfish” the next—both targeting syllable recognition, but through different visual narratives.
 
 Themes are modular and do not interfere with the core game logic, allowing content to be refreshed regularly without altering pedagogical fidelity.
 
-🚧 What You’ll Find in This Wiki
+🚧 #What You’ll Find in This Wiki
 
 This wiki contains detailed specifications for:
 * Each game type and its mechanics
